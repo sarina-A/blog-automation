@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3360" height="1248" viewBox="0 0 3360 1248">
+  <!-- Background -->
+  <rect width="3360" height="1248" fill="#f8f6f4"/>
+
+  <!-- Logo -->
+  <g transform="translate(72, 65)">
+    <rect width="120" height="135" rx="12" fill="#c41e3a"/>
+    <text x="18" y="52" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="white">RE</text>
+    <text x="18" y="100" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="white">ZO</text>
+    <text x="90" y="120" font-family="Arial, sans-serif" font-size="18" fill="white">AI</text>
+  </g>
+
+  <!-- Title -->
+  <text x="1680" y="190" text-anchor="middle" font-family="Georgia, serif" font-size="86">
+    <tspan font-weight="bold" fill="#1a1a1a">The 5 Features</tspan>
+    <tspan fill="#1a1a1a"> of Effective </tspan>
+    <tspan fill="#c41e3a">OmnichannelSupport</tspan>
+  </text>
+
+  <!-- Feature Labels -->
+  <text x="372" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#c41e3a" letter-spacing="3">FEATURE 1</text>
+  <text x="972" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#c41e3a" letter-spacing="3">FEATURE 2</text>
+  <text x="1680" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#c41e3a" letter-spacing="3">FEATURE 3</text>
+  <text x="2388" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#c41e3a" letter-spacing="3">FEATURE 4</text>
+  <text x="3000" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#c41e3a" letter-spacing="3">FEATURE 5</text>
+
+  <!-- Feature Box 1 -->
+  <g transform="translate(95, 370)">
+    <path d="M0,45 Q0,0 45,0 L465,0 Q510,0 510,45 L510,715 Q510,760 465,760 L45,760 Q0,760 0,715 Z" fill="#f5e6e8" stroke="#c41e3a" stroke-width="4"/>
+    <!-- Arrow -->
+    <path d="M510,340 L580,340 L580,300 L650,380 L580,460 L580,420 L510,420" fill="#f5e6e8" stroke="#c41e3a" stroke-width="4"/>
+
+    <text x="50" y="120" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1a1a1a">Unified</text>
+    <text x="50" y="180" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1a1a1a">Customer View</text>
+
+    <circle cx="70" cy="290" r="12" fill="#c41e3a"/>
+    <text x="100" y="300" font-family="Arial, sans-serif" font-size="36" fill="#333">Single profile</text>
+    <text x="100" y="350" font-family="Arial, sans-serif" font-size="36" fill="#333">consolidating all</text>
+    <text x="100" y="400" font-family="Arial, sans-serif" font-size="36" fill="#333">interactions,</text>
+    <text x="100" y="450" font-family="Arial, sans-serif" font-size="36" fill="#333">preferences, and</text>
+    <text x="100" y="500" font-family="Arial, sans-serif" font-size="36" fill="#333">history.</text>
+  </g>
+
+  <!-- Feature Box 2 -->
+  <g transform="translate(695, 370)">
+    <path d="M0,45 Q0,0 45,0 L465,0 Q510,0 510,45 L510,715 Q510,760 465,760 L45,760 Q0,760 0,715 Z" fill="#f5e6e8" stroke="#c41e3a" stroke-width="4"/>
+    <!-- Arrow -->
+    <path d="M510,340 L580,340 L580,300 L650,380 L580,460 L580,420 L510,420" fill="#f5e6e8" stroke="#c41e3a" stroke-width="4"/>
+
+    <text x="50" y="120" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1a1a1a">Channel</text>
+    <text x="50" y="180" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1a1a1a">Integration</text>
+
+    <circle cx="70" cy="290" r="12" fill="#c41e3a"/>
+    <text x="100" y="300" font-family="Arial, sans-serif" font-size="36" fill="#333">True connection</text>
+    <text x="100" y="350" font-family="Arial, sans-serif" font-size="36" fill="#333">between all</text>
+    <text x="100" y="400" font-family="Arial, sans-serif" font-size="36" fill="#333">communication</text>
+    <text x="100" y="450" font-family="Arial, sans-serif" font-size="36" fill="#333">platforms.</text>
+  </g>
+
+  <!-- Feature Box 3 -->
+  <g transform="translate(1403, 370)">
+    <path d="M0,45 Q0,0 45,0 L465,0 Q510,0 510,45 L510,715 Q510,760 465,760 L45,760 Q0,760 0,715 Z" fill="#f5e6e8" stroke="#c41e3a" stroke-width="4"/>
+    <!-- Arrow -->
+    <path d="M510,340 L580,340 L580,300 L650,380 L580,460 L580,420 L510,420" fill="#f5e6e8" stroke="#c41e3a" stroke-width="4"/>
+
+    <text x="50" y="120" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1a1a1a">AI &amp; Automation</text>
+
+    <circle cx="70" cy="230" r="12" fill="#c41e3a"/>
+    <text x="100" y="240" font-family="Arial, sans-serif" font-size="36" fill="#333">Intelligent</text>
+    <text x="100" y="290" font-family="Arial, sans-serif" font-size="36" fill="#333">assistance that</text>
+    <text x="100" y="340" font-family="Arial, sans-serif" font-size="36" fill="#333">enhances (not</text>
+    <text x="100" y="390" font-family="Arial, sans-serif" font-size="36" fill="#333">replaces) human</text>
+    <text x="100" y="440" font-family="Arial, sans-serif" font-size="36" fill="#333">support.</text>
+  </g>
+
+  <!-- Feature Box 4 -->
+  <g transform="translate(2111, 370)">
+    <path d="M0,45 Q0,0 45,0 L465,0 Q510,0 510,45 L510,715 Q510,760 465,760 L45,760 Q0,760 0,715 Z" fill="#f5e6e8" stroke="#c41e3a" stroke-width="4"/>
+    <!-- Arrow -->
+    <path d="M510,340 L580,340 L580,300 L650,380 L580,460 L580,420 L510,420" fill="#f5e6e8" stroke="#c41e3a" stroke-width="4"/>
+
+    <text x="50" y="120" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1a1a1a">Proactive</text>
+    <text x="50" y="180" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1a1a1a">Support</text>
+
+    <circle cx="70" cy="290" r="12" fill="#c41e3a"/>
+    <text x="100" y="300" font-family="Arial, sans-serif" font-size="36" fill="#333">Anticipating needs</text>
+    <text x="100" y="350" font-family="Arial, sans-serif" font-size="36" fill="#333">before customers</text>
+    <text x="100" y="400" font-family="Arial, sans-serif" font-size="36" fill="#333">reach out.</text>
+  </g>
+
+  <!-- Feature Box 5 -->
+  <g transform="translate(2723, 370)">
+    <path d="M0,45 Q0,0 45,0 L465,0 Q510,0 510,45 L510,715 Q510,760 465,760 L45,760 Q0,760 0,715 Z" fill="#f5e6e8" stroke="#c41e3a" stroke-width="4"/>
+
+    <text x="50" y="120" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1a1a1a">Self-Service</text>
+    <text x="50" y="180" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1a1a1a">Options</text>
+
+    <circle cx="70" cy="290" r="12" fill="#c41e3a"/>
+    <text x="100" y="300" font-family="Arial, sans-serif" font-size="36" fill="#333">Empowering</text>
+    <text x="100" y="350" font-family="Arial, sans-serif" font-size="36" fill="#333">customers to find</text>
+    <text x="100" y="400" font-family="Arial, sans-serif" font-size="36" fill="#333">answers</text>
+    <text x="100" y="450" font-family="Arial, sans-serif" font-size="36" fill="#333">independently.</text>
+  </g>
+</svg>

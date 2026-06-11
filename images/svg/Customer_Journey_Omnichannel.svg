@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700');
+      .title-black { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 36px; font-weight: 600; fill: #1A1A1A; }
+      .title-red { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 36px; font-weight: 600; fill: #E31C3D; }
+      .subtitle { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15px; font-weight: 300; fill: #6B7280; }
+      .stage-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15px; font-weight: 600; fill: #1A1A1A; }
+      .stage-desc { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 11px; font-weight: 300; fill: #6B7280; }
+      .zone-label { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 10px; font-weight: 600; fill: #9CA3AF; letter-spacing: 1px; }
+      .context-text { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 11px; font-weight: 600; fill: white; }
+      .stage-number { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13px; font-weight: 600; fill: white; }
+    </style>
+    <linearGradient id="context-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E31C3D"/>
+      <stop offset="100%" style="stop-color:#C4172F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="900" fill="#F8F9FA"/>
+
+  <!-- Logo placeholder -->
+  <g id="logo" transform="translate(50, 30)">
+    <rect width="60" height="60" rx="8" fill="#E31C3D"/>
+    <text x="8" y="25" fill="white" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="700">RE</text>
+    <text x="8" y="48" fill="white" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="700">ZO</text>
+    <text x="65" y="48" fill="#E31C3D" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="600">.AI</text>
+  </g>
+
+  <!-- Title -->
+  <text x="700" y="65" text-anchor="middle">
+    <tspan class="title-black">One Customer, Multiple Touchpoints, </tspan>
+    <tspan class="title-red">One Seamless Experience</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="700" y="95" text-anchor="middle" class="subtitle">The Customer Journey Through Omnichannel Support</text>
+
+  <!-- Background Zones -->
+  <g id="bg-zones" opacity="0.35">
+    <rect x="70" y="130" width="240" height="250" rx="20" fill="#E5E7EB"/>
+    <rect x="400" y="130" width="240" height="250" rx="20" fill="#E5E7EB"/>
+    <rect x="760" y="130" width="240" height="250" rx="20" fill="#E5E7EB"/>
+    <rect x="1090" y="130" width="240" height="250" rx="20" fill="#E5E7EB"/>
+    <rect x="760" y="500" width="240" height="250" rx="20" fill="#E5E7EB"/>
+    <rect x="400" y="500" width="240" height="250" rx="20" fill="#E5E7EB"/>
+    <rect x="70" y="500" width="240" height="250" rx="20" fill="#E5E7EB"/>
+  </g>
+
+  <!-- Journey Path -->
+  <g id="journey-path">
+    <!-- Background path -->
+    <path d="M 190 260 L 520 260 L 880 260 Q 1210 260, 1210 445 Q 1210 630, 880 630 L 520 630 L 190 630"
+          stroke="#E31C3D" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.25"/>
+    <!-- Dashed path -->
+    <path d="M 190 260 L 520 260 L 880 260 Q 1210 260, 1210 445 Q 1210 630, 880 630 L 520 630 L 190 630"
+          stroke="#E31C3D" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="12,8"/>
+
+    <!-- Direction arrows -->
+    <polygon points="355,255 365,260 355,265" fill="#E31C3D"/>
+    <polygon points="700,255 710,260 700,265" fill="#E31C3D"/>
+    <polygon points="1205,445 1210,455 1215,445" fill="#E31C3D"/>
+    <polygon points="700,635 690,630 700,625" fill="#E31C3D"/>
+    <polygon points="355,635 345,630 355,625" fill="#E31C3D"/>
+
+    <!-- Connection dots -->
+    <circle cx="190" cy="260" r="10" fill="#E31C3D"/>
+    <circle cx="520" cy="260" r="10" fill="#E31C3D"/>
+    <circle cx="880" cy="260" r="10" fill="#E31C3D"/>
+    <circle cx="1210" cy="445" r="10" fill="#E31C3D" opacity="0.5"/>
+    <circle cx="880" cy="630" r="10" fill="#E31C3D"/>
+    <circle cx="520" cy="630" r="10" fill="#E31C3D"/>
+    <circle cx="190" cy="630" r="10" fill="#E31C3D"/>
+  </g>
+
+  <!-- Zone Labels -->
+  <text x="150" y="335" class="zone-label">KNOWLEDGE BASE</text>
+  <text x="480" y="335" class="zone-label">SOCIAL MEDIA</text>
+  <text x="850" y="335" class="zone-label">LIVE CHAT</text>
+  <text x="1180" y="705" class="zone-label">PHONE</text>
+  <text x="510" y="705" class="zone-label">EMAIL</text>
+  <text x="140" y="705" class="zone-label">CRM SYSTEM</text>
+
+  <!-- Stage 1: Discovery -->
+  <g id="stage-1" transform="translate(90, 140)">
+    <rect width="200" height="200" rx="14" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+    <circle cx="20" cy="-10" r="14" fill="#E31C3D"/>
+    <text x="20" y="-5" text-anchor="middle" class="stage-number">1</text>
+    <circle cx="100" cy="55" r="25" fill="#FDE2E7"/>
+    <path d="M105.5 67h-.6l-.2-.2c.8-1 1.3-2.2 1.3-3.5 0-2.9-2.4-5.2-5.2-5.2s-5.2 2.4-5.2 5.2 2.4 5.2 5.2 5.2c1.3 0 2.5-.5 3.4-1.3l.2.2v.6l4 4 1.2-1.2-4-3.8zm-4.7 0c-2 0-3.6-1.6-3.6-3.6s1.6-3.6 3.6-3.6 3.6 1.6 3.6 3.6-1.6 3.6-3.6 3.6z" fill="#E31C3D"/>
+    <text x="100" y="105" text-anchor="middle" class="stage-title">Discovery</text>
+    <text x="100" y="130" text-anchor="middle" class="stage-desc">Customer encounters</text>
+    <text x="100" y="145" text-anchor="middle" class="stage-desc">issue, searches</text>
+    <text x="100" y="160" text-anchor="middle" class="stage-desc">FAQ/knowledge base</text>
+  </g>
+
+  <!-- Context Bubble 1 -->
+  <g id="bubble-1" transform="translate(120, 365)">
+    <rect width="140" height="35" rx="10" fill="url(#context-grad)"/>
+    <polygon points="70,35 60,45 80,45" fill="#C4172F"/>
+    <text x="70" y="23" text-anchor="middle" class="context-text">Context: Issue identified</text>
+  </g>
+
+  <!-- Stage 2: Initial Contact -->
+  <g id="stage-2" transform="translate(420, 140)">
+    <rect width="200" height="200" rx="14" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+    <circle cx="20" cy="-10" r="14" fill="#E31C3D"/>
+    <text x="20" y="-5" text-anchor="middle" class="stage-number">2</text>
+    <circle cx="100" cy="55" r="25" fill="#FDE2E7"/>
+    <path d="M109 63c-.6 0-1.2.2-1.6.6l-6.3-3.7c0-.2.1-.4.1-.6s0-.4-.1-.6l6.2-3.6c.4.4 1 .7 1.6.7 1.3 0 2.4-1.1 2.4-2.4s-1.1-2.4-2.4-2.4-2.4 1.1-2.4 2.4c0 .2 0 .4.1.6l-6.2 3.6c-.4-.4-1-.7-1.6-.7-1.3 0-2.4 1.1-2.4 2.4s1.1 2.4 2.4 2.4c.6 0 1.2-.2 1.6-.6l6.3 3.7c0 .2-.1.3-.1.5 0 1.3 1 2.3 2.3 2.3s2.3-1 2.3-2.3-1-2.4-2.2-2.4z" fill="#E31C3D"/>
+    <text x="100" y="105" text-anchor="middle" class="stage-title">Initial Contact</text>
+    <text x="100" y="130" text-anchor="middle" class="stage-desc">Starts conversation</text>
+    <text x="100" y="145" text-anchor="middle" class="stage-desc">on social media</text>
+  </g>
+
+  <!-- Context Bubble 2 -->
+  <g id="bubble-2" transform="translate(450, 365)">
+    <rect width="140" height="35" rx="10" fill="url(#context-grad)"/>
+    <polygon points="70,35 60,45 80,45" fill="#C4172F"/>
+    <text x="70" y="23" text-anchor="middle" class="context-text">Context: + Social interaction</text>
+  </g>
+
+  <!-- Stage 3: Channel Switch -->
+  <g id="stage-3" transform="translate(780, 140)">
+    <rect width="200" height="200" rx="14" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+    <circle cx="20" cy="-10" r="14" fill="#E31C3D"/>
+    <text x="20" y="-5" text-anchor="middle" class="stage-number">3</text>
+    <circle cx="100" cy="55" r="25" fill="#FDE2E7"/>
+    <path d="M112 45H88c-.9 0-1.6.7-1.6 1.6v14.4l3.2-3.2h22.4c.9 0 1.6-.7 1.6-1.6v-9.6c0-.9-.7-1.6-1.6-1.6zm0 11.2H90.4l-1.6 1.6V46.6h23.2v9.6z" fill="#E31C3D"/>
+    <text x="100" y="105" text-anchor="middle" class="stage-title">Channel Switch</text>
+    <text x="100" y="130" text-anchor="middle" class="stage-desc">Continues via live chat</text>
+    <text x="100" y="145" text-anchor="middle" class="stage-desc">(context preserved)</text>
+  </g>
+
+  <!-- Context Bubble 3 -->
+  <g id="bubble-3" transform="translate(810, 365)">
+    <rect width="140" height="35" rx="10" fill="url(#context-grad)"/>
+    <polygon points="70,35 60,45 80,45" fill="#C4172F"/>
+    <text x="70" y="23" text-anchor="middle" class="context-text">Context: + Chat transcript</text>
+  </g>
+
+  <!-- Stage 4: Escalation -->
+  <g id="stage-4" transform="translate(1110, 510)">
+    <rect width="200" height="200" rx="14" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+    <circle cx="20" cy="-10" r="14" fill="#E31C3D"/>
+    <text x="20" y="-5" text-anchor="middle" class="stage-number">4</text>
+    <circle cx="100" cy="55" r="25" fill="#FDE2E7"/>
+    <path d="M94.5 57.5c1.2 2.3 3 4.1 5.3 5.3l1.8-1.8c.2-.2.5-.3.8-.2.9.3 1.9.5 2.9.5.4 0 .8.4.8.8v2.7c0 .4-.4.8-.8.8-7.5 0-13.6-6.1-13.6-13.6 0-.4.4-.8.8-.8h2.8c.4 0 .8.4.8.8 0 1 .2 2 .5 2.9.1.3 0 .6-.2.8l-1.9 1.8z" fill="#E31C3D"/>
+    <text x="100" y="105" text-anchor="middle" class="stage-title">Escalation</text>
+    <text x="100" y="130" text-anchor="middle" class="stage-desc">Moves to phone call</text>
+    <text x="100" y="145" text-anchor="middle" class="stage-desc">with agent (full</text>
+    <text x="100" y="160" text-anchor="middle" class="stage-desc">history available)</text>
+  </g>
+
+  <!-- Context Bubble 4 -->
+  <g id="bubble-4" transform="translate(1140, 735)">
+    <rect width="140" height="35" rx="10" fill="url(#context-grad)"/>
+    <polygon points="70,35 60,45 80,45" fill="#C4172F"/>
+    <text x="70" y="23" text-anchor="middle" class="context-text">Context: + Call notes added</text>
+  </g>
+
+  <!-- Stage 5: Resolution -->
+  <g id="stage-5" transform="translate(420, 510)">
+    <rect width="200" height="200" rx="14" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+    <circle cx="20" cy="-10" r="14" fill="#E31C3D"/>
+    <text x="20" y="-5" text-anchor="middle" class="stage-number">5</text>
+    <circle cx="100" cy="55" r="25" fill="#FDE2E7"/>
+    <path d="M112 45H88c-.9 0-1.6.7-1.6 1.6v9.6c0 .9.7 1.6 1.6 1.6h24c.9 0 1.6-.7 1.6-1.6v-9.6c0-.9-.7-1.6-1.6-1.6zm0 3.2l-12 7.5-12-7.5v-1.6l12 7.5 12-7.5v1.6z" fill="#E31C3D"/>
+    <text x="100" y="105" text-anchor="middle" class="stage-title">Resolution</text>
+    <text x="100" y="130" text-anchor="middle" class="stage-desc">Issue resolved, follow-up</text>
+    <text x="100" y="145" text-anchor="middle" class="stage-desc">sent via email</text>
+  </g>
+
+  <!-- Context Bubble 5 -->
+  <g id="bubble-5" transform="translate(450, 735)">
+    <rect width="140" height="35" rx="10" fill="url(#context-grad)"/>
+    <polygon points="70,35 60,45 80,45" fill="#C4172F"/>
+    <text x="70" y="23" text-anchor="middle" class="context-text">Context: + Resolution details</text>
+  </g>
+
+  <!-- Stage 6: Feedback Loop -->
+  <g id="stage-6" transform="translate(90, 510)">
+    <rect width="200" height="200" rx="14" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+    <circle cx="20" cy="-10" r="14" fill="#E31C3D"/>
+    <text x="20" y="-5" text-anchor="middle" class="stage-number">6</text>
+    <circle cx="100" cy="55" r="25" fill="#FDE2E7"/>
+    <path d="M100 48v-2.4l-3.2 3.2 3.2 3.2V50c2.6 0 4.8 2.2 4.8 4.8 0 .8-.2 1.6-.6 2.2l1.2 1.2c.6-1 1-2.2 1-3.4 0-3.5-2.9-6.4-6.4-6.4zm0 11.2c-2.6 0-4.8-2.2-4.8-4.8 0-.8.2-1.6.6-2.2l-1.2-1.2c-.6 1-1 2.2-1 3.4 0 3.5 2.9 6.4 6.4 6.4v2.4l3.2-3.2-3.2-3.2v2.4z" fill="#E31C3D"/>
+    <text x="100" y="105" text-anchor="middle" class="stage-title">Feedback Loop</text>
+    <text x="100" y="130" text-anchor="middle" class="stage-desc">Experience captured,</text>
+    <text x="100" y="145" text-anchor="middle" class="stage-desc">preferences updated</text>
+  </g>
+
+  <!-- Context Bubble 6 -->
+  <g id="bubble-6" transform="translate(110, 735)">
+    <rect width="160" height="35" rx="10" fill="url(#context-grad)"/>
+    <polygon points="80,35 70,45 90,45" fill="#C4172F"/>
+    <text x="80" y="23" text-anchor="middle" class="context-text">Context: Complete profile updated</text>
+  </g>
+
+  <!-- Customer Avatar -->
+  <g id="customer-avatar" transform="translate(168, 608)">
+    <circle cx="22" cy="22" r="22" fill="#E31C3D" stroke="white" stroke-width="3"/>
+    <path d="M22 22c1.8 0 3.2-1.4 3.2-3.2s-1.4-3.2-3.2-3.2-3.2 1.4-3.2 3.2 1.4 3.2 3.2 3.2zm0 1.6c-2.1 0-6.4 1.1-6.4 3.2v1.6h12.8v-1.6c0-2.1-4.3-3.2-6.4-3.2z" fill="white"/>
+  </g>
+</svg>

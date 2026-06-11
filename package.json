@@ -1,0 +1,28 @@
+{
+  "name": "rezo-blog-generator",
+  "version": "2.0.0",
+  "description": "Claude Code-powered blog article generation system for Rezo.ai",
+  "main": "blog-generator.js",
+  "scripts": {
+    "start": "node blog-generator.js",
+    "generate": "node blog-generator.js",
+    "seo": "node seo-optimizer.js",
+    "optimize": "node seo-optimizer.js",
+    "images": "node generate-images.js"
+  },
+  "keywords": [
+    "blog",
+    "automation",
+    "content",
+    "seo",
+    "rezo",
+    "claude"
+  ],
+  "author": "Rezo.ai Marketing Team",
+  "license": "ISC",
+  "dependencies": {
+    "docx": "^9.5.1",
+    "puppeteer": "^24.29.1",
+    "sharp": "^0.34.5"
+  }
+}
